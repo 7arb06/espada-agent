@@ -81,7 +81,7 @@ flowchart TD
 **1. تنزيل المشروع وتثبيت المكتبات**
 
 ```bash
-git clone https://github.com/<اسم-الحساب>/espada-agent.git
+git clone https://github.com/7arb06/espada-agent.git
 cd espada-agent
 pip install -r requirements.txt
 ```
