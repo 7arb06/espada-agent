@@ -15,6 +15,9 @@
 **رابط التشغيل المباشر:** https://espada-agent.streamlit.app
 (إن ظهر أن التطبيق نائم، اضغط زر إيقاظه وانتظر دقيقة.)
 
+**نسخة احتياطية للتشغيل المحلي:** [تنزيل المشروع كاملاً (ZIP)](https://github.com/7arb06/espada-agent/archive/refs/heads/main.zip)،
+فك الضغط ثم اتبع [خطوات التشغيل](#التشغيل). تحتاج مفتاح Gemini مجانياً خاصاً بك.
+
 الواجهة بالعربية والإنجليزية (زر اللغة أعلى الصفحة)، وتقارير PDF وشروحات الوكيل تتبع اللغة المختارة.
 The interface is available in Arabic and English (language button at the top of the page).
 
