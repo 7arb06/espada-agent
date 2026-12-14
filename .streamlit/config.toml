@@ -1,0 +1,15 @@
+[theme]
+base = "light"
+primaryColor = "#7B1E2E"
+backgroundColor = "#F4ECDF"
+secondaryBackgroundColor = "#EADFCB"
+textColor = "#2E1A1D"
+borderColor = "#DCCBB3"
+baseRadius = "6px"
+font = "IBM Plex Sans Arabic:https://fonts.googleapis.com/css2?family=IBM+Plex+Sans+Arabic:wght@400;500;600;700&display=swap"
+
+[client]
+toolbarMode = "minimal"
+
+[server]
+maxUploadSize = 20

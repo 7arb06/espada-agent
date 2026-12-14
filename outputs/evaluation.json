@@ -1,0 +1,24 @@
+[
+ {
+  "run": 1,
+  "correct": "11/12",
+  "unsupported_causes": 0,
+  "manual_review": 1,
+  "order_draft": 1,
+  "seconds": 197,
+  "llm_calls": 49,
+  "input_tokens": 53522,
+  "output_tokens": 2402
+ },
+ {
+  "run": 2,
+  "correct": "12/12",
+  "unsupported_causes": 0,
+  "manual_review": 2,
+  "order_draft": 1,
+  "seconds": 213,
+  "llm_calls": 47,
+  "input_tokens": 51694,
+  "output_tokens": 2500
+ }
+]

@@ -1,0 +1,54 @@
+{
+ "note": "answer key for tests only; the app never reads it",
+ "reference_date": "2026-12-08",
+ "gap_patients": {
+  "P-001": {
+   "classification": "documented_reason",
+   "evidence_id": "N1"
+  },
+  "P-002": {
+   "classification": "unknown",
+   "evidence_id": null
+  },
+  "P-007": {
+   "classification": "documented_reason",
+   "evidence_id": "C1"
+  },
+  "P-011": {
+   "classification": "documented_reason",
+   "evidence_id": "C2"
+  },
+  "P-014": {
+   "classification": "documented_reason",
+   "evidence_id": "N4"
+  },
+  "P-018": {
+   "classification": "record_conflict",
+   "evidence_id": null
+  },
+  "P-024": {
+   "classification": "unknown",
+   "evidence_id": null
+  },
+  "P-027": {
+   "classification": "unknown",
+   "evidence_id": null
+  },
+  "P-030": {
+   "classification": "unknown",
+   "evidence_id": null
+  },
+  "P-033": {
+   "classification": "documented_reason",
+   "evidence_id": "N11"
+  },
+  "P-036": {
+   "classification": "record_conflict",
+   "evidence_id": null
+  },
+  "P-039": {
+   "classification": "unknown",
+   "evidence_id": null
+  }
+ }
+}
